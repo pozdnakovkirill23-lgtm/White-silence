@@ -17,8 +17,6 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
-        with:
-          packages: 'platform-tools;platforms;build-tools;platforms;'
 
       - name: Export Godot project
         id: export
