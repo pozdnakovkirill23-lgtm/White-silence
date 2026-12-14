@@ -17,11 +17,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
-          api-level: 34
-          build-tools: 34.0.0
-          ndk-version: 26.1.10909125
+          packages: 'platform-tools'
 
       - name: Export Godot project
         id: export
